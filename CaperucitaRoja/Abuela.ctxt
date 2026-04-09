@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Abuela
+comment1.params=
+comment1.target=int\ getEdad()
+comment2.params=
+comment2.target=boolean\ isSalud()
+comment3.params=
+comment3.target=boolean\ isRescatada()
+comment4.params=edad
+comment4.target=void\ setEdad(int)
+comment5.params=salud
+comment5.target=void\ setSalud(boolean)
+comment6.params=rescatada
+comment6.target=void\ setRescatada(boolean)
+numComments=7

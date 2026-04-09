@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Lenador
+comment1.params=
+comment1.target=void\ rescatar()
+comment2.params=
+comment2.target=boolean\ abrirPanza()
+comment3.params=
+comment3.target=java.lang.Boolean\ rellenarPanza()
+numComments=4
